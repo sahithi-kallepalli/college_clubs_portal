@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Clubs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(to right, #141e30, #243b55);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: url("https://images.unsplash.com/photo-1520975918318-3a2f02d1f7f4") no-repeat center/cover;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .clubs-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 50px;
+    }
+
+    .club-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+
+    .club-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .club-card img {
+      width: 70px;
+      margin-bottom: 15px;
+    }
+
+    .club-card h2 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.7);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore Academic Clubs</h1>
+    <p>Opportunities Beyond the Classroom – join a club today!</p>
+  </header>
+
+  <main>
+    <div class="clubs-container">
+      <div class="club-card">
+        <img src="assets/logos/earth.jpg" alt="Sustainable development Club" >
+        <h2>Sustainable development Club</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/robo.jpg" alt="Robotics Club">
+        <h2>Robotics Club</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/cctech.jpg" alt="Tech Post Club Code">
+        <h2>Tech Post Club Code</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/mathclub.jpg" alt="Mathletes Club">
+        <h2>Mathletes Club</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/hinduclub.jpg" alt="The Hindu Future India Club">
+        <h2>The Hindu Future India Club</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/book.jpg" alt="Page Turner’s">
+        <h2>Page Turner’s</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/astro.jpg" alt="Astronomy club">
+        <h2>Astronomy club</h2>
+      </div>
+      <div class="club-card">
+        <img src="assets/logos/toastmaster.jpg">
+        <h2>Toast Masters</h2>
+      </div>
+      <div class="club-card">
+        <img src=>
+        <h2>Sahaya club</h2>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Academic Clubs | Designed Creatively</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVECW Clubs Portal - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      <img src="assets/logos/svecw.jpg" alt="SVECW Logo" class="logo">
+      <h2>SVECW CLUBS PORTAL</h2>
+      <p class="subtitle">Login to explore your campus clubs</p>
+
+      <form id="login-form">
+        <div class="input-group">
+          <input type="email" id="email" required>
+          <label for="email">College Email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="password" required>
+          <label for="password">Password</label>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+      
+
+      <a href="#" class="forgot">Forgot Password?</a>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+  <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"></script>
+
+  <!-- Your JS files -->
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

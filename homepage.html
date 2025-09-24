@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage</title>
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>Campus Club Management</h1>
+    <button id="logout-btn" class="btn">Logout</button>
+  </header>
+
+  <section class="welcome">
+    <h2>Welcome to the Club Portal 🎉</h2>
+    <p>Explore and manage Academic & Non-Academic clubs</p>
+    <p id="welcome-msg"></p> <!-- Added this line -->
+  </section>
+
+  <main class="card-container">
+    <div class="card" onclick="window.location.href='academic.html'">
+      <h3>Academic Clubs</h3>
+      <p>Learn, innovate, and grow through academic clubs.</p>
+    </div>
+    <div class="card" onclick="window.location.href='nonacademic.html'">
+      <h3>Non-Academic Clubs</h3>
+      <p>Discover creativity, culture, and fun beyond academics.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Campus Club Management</p>
+  </footer>
+
+  <script type="module" src="js/homepage.js"></script>
+</body>
+</html>
